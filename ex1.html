@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercicio 1</title>
+    <script>
+        class Termometro {
+            #temperatura = 20;
+            constructor(temperatura){
+                if(typeof temperatura === "number"){
+                    this.#temperatura = temperatura;
+                }
+            }
+            get temperatura (){
+               return this.#temperatura;
+            }
+            set temperatura(novaTemperatura){
+                if(typeof novaTemperatura === "number"){
+                    this.#temperatura = novaTemperatura
+                }
+            }
+        }
+        const t = new Termometro(25);
+
+        console.log("Temperatura: " + t.temperatura);
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

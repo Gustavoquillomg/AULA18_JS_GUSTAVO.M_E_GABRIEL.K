@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercicio 2</title>
+    <script>
+        class ControledeEstoque {
+            #quantidade = 0;
+            constructor (valor){
+                if(typeof valor === "number" && valor >=0){
+                    this.#quantidade = valor;
+                }
+            }
+            get quantidade (){
+                return this.#quantidade;
+            }
+            set quantidade (novoValor){
+                if(typeof novoValor === "number" && novoValor>=0){
+                    this.#quantidade = novoValor;
+                } else{
+                    console.log("Estoque não pode ser negativo!!")
+                }
+            }
+        }
+        const estoque = new ControledeEstoque(10);
+        console.log("Estoque: "+ estoque.quantidade);
+        estoque.quantidade = 20;
+        console.log("Estoque atualizado: "+ estoque.quantidade);
+        estoque.quantidade = -5;
+        console.log("Tentativa inválida!");
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

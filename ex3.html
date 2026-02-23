@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercicio 3</title>
+    <script>
+        class Usuario {
+            #email;
+            #senha;
+            constructor(email, senha){
+                this.#email = email;
+                this.#senha = senha;
+        }
+            get email(){
+            return this.#email;
+        }
+            verificarSenha(palpite){
+            return palpite === this.#senha;
+        }
+    }
+        const user = new Usuario("gustavo@email.com", "1234");
+        console.log("Email:", user.email);
+        console.log("Senha correta?", user.verificarSenha("1234"));
+        console.log("Senha correta?", user.verificarSenha("9999"));
+</script>
+</head>
+<body>
+    
+</body>
+</html>
